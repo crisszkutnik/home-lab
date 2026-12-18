@@ -44,10 +44,8 @@ spec:
                 secretKeyRef:
                   name: telegram-bot-secrets
                   key: KAFKA_BROKERS
-            - name: AI_PROVIDER
-              value: "gemini"
-            - name: GEMINI_MODEL
-              value: "gemini-3.5-flash-lite"
+            - name: AI_REQUEST_TIMEOUT_MS
+              value: "90000"
             - name: GEMINI_API_KEY
               valueFrom:
                 secretKeyRef:
