@@ -16,7 +16,7 @@ spec:
         app: telegram-bot-pod
     spec:
       containers:
-        - image: ghcr.io/crisszkutnik/telegram-bot:1.5.2
+        - image: ghcr.io/crisszkutnik/telegram-bot:1.5.3
           imagePullPolicy: IfNotPresent
           name: telegram-bot-container
           resources:
