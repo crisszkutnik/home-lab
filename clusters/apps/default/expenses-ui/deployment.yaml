@@ -16,7 +16,7 @@ spec:
         app: expenses-ui-pod
     spec:
       containers:
-        - image: ghcr.io/crisszkutnik/expenses-ui:1.0.7
+        - image: ghcr.io/crisszkutnik/expenses-ui:1.0.8
           imagePullPolicy: IfNotPresent
           name: expenses-ui-container
           resources:
